@@ -1,0 +1,94 @@
+*{
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ffd6e8, #ffeef6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  background: #fff0f6;
+  padding: 28px 22px;
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  width: 90%;
+  max-width: 360px;
+  z-index: 2;
+}
+
+h1 {
+  color: #d6336c;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #ad1457;
+  font-size: 1.1rem;
+}
+
+.buttons {
+  margin-top: 26px;
+  position: relative;
+  height: 70px;
+}
+
+button {
+  padding: 12px 22px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.2s ease, width 0.2s ease, height 0.2s ease;
+}
+
+#yes {
+  background: #ff4d6d;
+  color: white;
+}
+
+#no {
+  background: #adb5bd;
+  color: black;
+  position: absolute;
+  left: 150px;
+}
+
+#message {
+  margin-top: 18px;
+  font-size: 18px;
+  color: #c9184a;
+}
+
+footer {
+  margin-top: 24px;
+  font-style: italic;
+  color: #6a1b9a;
+  font-size: 0.85rem;
+}
+
+.credit {
+  font-style: normal;
+  opacity: 0.8;
+}
+
+/* Floating hearts */
+.hearts span {
+  position: absolute;
+  bottom: -20px;
+  font-size: 18px;
+  animation: floatUp 6s linear infinite;
+  opacity: 0.7;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(1); opacity: 0.7; }
+  100% { transform: translateY(-110vh) scale(1.6); opacity: 0; }
+}
